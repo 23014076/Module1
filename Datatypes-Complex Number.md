@@ -13,23 +13,17 @@ To write a Python program that reads two integers, creates a complex number usin
 
 ## 💻 Program
 ```
-a=int(input()) 
-
-b=int(input()) 
-
-x=complex(a,b) 
-
-print(x) 
-
-print(x.real) 
-
-print(x.imag)
+a=int(input())
+b=int(input())
+c=complex(a,b)
+print(c)
+print(float(a))
+print(float(b))
 ```
 
 ## Output
+<img width="414" height="249" alt="image" src="https://github.com/user-attachments/assets/d56f946c-542b-4a0a-a421-4f1e3589a343" />
 
-<img width="887" height="224" alt="image" src="https://github.com/user-attachments/assets/6c0631fa-25cc-4283-aabc-2a945d464802" />
 
 ## Result
-
-Thus the prgram has been successfully executed.
+Thus, the Python program to read two integers, create a complex number using complex(), and print the complex number along with its real and imaginary parts was executed successfully, and the output was verified.
