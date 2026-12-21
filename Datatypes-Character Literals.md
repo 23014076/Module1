@@ -9,15 +9,16 @@ To write a Python program that prints the characters `'T'` and `'a'` using chara
 
 ## 🧾 Program
 ```
-char1='T'
-char2='a'
-print(char1)
-print(char2)
+v = 'T'
+w = 'a'
+ 
+print(v)
+print(w)
 ```
-## Output
 
-<img width="951" height="250" alt="image" src="https://github.com/user-attachments/assets/208f932e-2eff-43fe-a7c3-0815750f759e" />
+## Output
+<img width="289" height="132" alt="image" src="https://github.com/user-attachments/assets/cde26e9e-e0d9-454c-96cf-a96472ad7d9e" />
+
 
 ## Result
-
-Therefore to write a Python program that prints the characters 'T' and 'a' using character literals is compiled and the output is verified successfully.
+Thus, the Python program to print the characters 'T' and 'a' using character literals was executed successfully, and the output was verified.
